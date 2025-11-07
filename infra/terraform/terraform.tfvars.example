@@ -1,0 +1,3 @@
+app_repository_url = "https://github.com/<TU_USUARIO>/asr3-disponibilidad.git"
+branch = "main"
+db_password = "Cambiar123!"
